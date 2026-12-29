@@ -16,7 +16,7 @@ import styles from './ranking.module.css';
 export const revalidate = 600;
 
 export const metadata: Metadata = {
-	title: `Ranking ${TEMPORADA} - Espírito Lúdico`,
+	title: `Circuito Espírito Lúdico ${TEMPORADA} - Ranking de pontos`,
 	description:
 		'Alugue jogos de tabuleiro, participe dos eventos, some pontos e dispute o topo do ranking da Espírito Lúdico.',
 };
@@ -34,7 +34,7 @@ const perguntas = [
 	},
 	{
 		pergunta: 'Os pontos zeram?',
-		resposta: `O ranking do mês recomeça todo dia 1º, com chance nova para todo mundo. O ranking geral soma tudo o que você fez em ${TEMPORADA}.`,
+		resposta: `Cada mês é uma etapa: o ranking do mês recomeça todo dia 1º, com chance nova para todo mundo. O ranking geral soma tudo o que você fez em ${TEMPORADA}.`,
 	},
 	{
 		pergunta: 'E se der empate?',
@@ -61,8 +61,9 @@ export default async function RankingPage() {
 						<div>
 							<h1>Quem joga mais, sobe mais!</h1>
 							<p>
-								Alugue jogos, venha aos eventos, traga a turma e some pontos.
-								Todo mês tem voucher para quem ficar no topo do ranking.
+								No Circuito Espírito Lúdico, você aluga jogos, vem aos eventos,
+								traz a turma e soma pontos. Cada mês é uma etapa, com voucher
+								para quem ficar no topo.
 							</p>
 							<div className={styles.botoes}>
 								<a
@@ -90,7 +91,7 @@ export default async function RankingPage() {
 				</section>
 
 				<section id='ranking' className={styles.secao}>
-					<h2>Ranking {TEMPORADA}</h2>
+					<h2>Ranking do Circuito {TEMPORADA}</h2>
 					<Tabela dados={dados} />
 				</section>
 
@@ -129,8 +130,8 @@ export default async function RankingPage() {
 						<div className={styles.premioMes}>
 							<h3>Todo mês: voucher</h3>
 							<p>
-								Quem fechar o mês em primeiro lugar ganha um voucher para usar
-								na Espírito Lúdico.
+								Quem fechar o mês em primeiro lugar vence a etapa e ganha um
+								voucher para usar na Espírito Lúdico.
 							</p>
 							<a
 								className={styles.botaoBranco}
@@ -174,7 +175,7 @@ export default async function RankingPage() {
 					<a
 						className={styles.botaoRosa}
 						href={linkWhatsApp(
-							'Olá! Quero participar do ranking da Espírito Lúdico. Meu apelido no placar pode ser: ',
+							'Olá! Quero participar do Circuito Espírito Lúdico. Meu apelido no placar pode ser: ',
 						)}
 						target='_blank'
 						rel='noopener noreferrer'
