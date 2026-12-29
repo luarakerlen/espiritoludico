@@ -1,0 +1,62 @@
+.pagina {
+	padding-top: 76px;
+	background: white;
+	color: #1f2933;
+	color-scheme: light;
+}
+
+.conteudo {
+	max-width: 46rem;
+	margin: 0 auto;
+	padding: 4rem 1.5rem 5rem;
+	font-size: 1.1rem;
+	line-height: 1.7;
+}
+
+.conteudo h1 {
+	color: var(--primary-blue);
+	font-size: clamp(2rem, 6vw, 3rem);
+	line-height: 1.1;
+}
+
+.conteudo h2 {
+	margin: 2.5rem 0 0.75rem;
+	color: var(--primary-blue);
+	font-size: 1.5rem;
+	line-height: 1.25;
+}
+
+.conteudo p + p,
+.conteudo ul + p,
+.usos + p {
+	margin-top: 1rem;
+}
+
+.conteudo ul {
+	margin-top: 0.75rem;
+	padding-left: 1.5rem;
+}
+
+.conteudo a {
+	color: var(--primary-blue);
+	text-decoration: underline;
+	overflow-wrap: anywhere;
+}
+
+.data {
+	margin: 0.75rem 0 1.5rem;
+	color: #52606d;
+}
+
+.usos > div {
+	padding: 1rem 0;
+	border-bottom: 1px solid #d5e3ec;
+}
+
+.usos dt {
+	font-weight: 700;
+}
+
+.usos dd {
+	margin: 0;
+}

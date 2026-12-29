@@ -198,10 +198,10 @@ export default function Footer() {
 									<strong>E-mail:</strong>
 									<button
 										onClick={() =>
-											window.open('mailto:contato@espiritoludico.com.br')
+											window.open('mailto:espiritoludico@gmail.com')
 										}
 									>
-										contato@espiritoludico.com.br
+										espiritoludico@gmail.com
 									</button>
 								</div>
 							</div>
