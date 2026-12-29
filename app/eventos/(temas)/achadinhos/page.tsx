@@ -7,7 +7,6 @@ import EventInfo from './components/EventInfo/EventInfo';
 import Games from './components/Games/Games';
 import Tickets from './components/Tickets/Tickets';
 import FAQ from './components/FAQ/FAQ';
-import CookieBanner from './components/CookieBanner/CookieBanner';
 
 import styles from './page.module.css';
 
@@ -30,7 +29,6 @@ export default function AchadinhosPage() {
 				<Games />
 				<Tickets encerrado={encerrado} />
 				<FAQ />
-				<CookieBanner />
 			</main>
 		</div>
 	);
