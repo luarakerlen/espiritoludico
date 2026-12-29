@@ -153,18 +153,10 @@ export default function Eventos() {
 	return (
 		<section id='eventos' className={styles.eventos}>
 			<div className={styles.container}>
-				<div className={styles.header}>
-					<h2 className={styles.title}>EVENTOS</h2>
-					<p className={styles.subtitle}>
-						Além do aluguel, criamos experiências memoráveis através de
-						encontros de jogatinas com os nossos clientes e eventos particulares
-					</p>
-				</div>
-
 				<div className={styles.content}>
 					<div className={styles.gameNightSection}>
 						<div className={styles.gameNightContent}>
-							<h3>Nossos Eventos de Jogos</h3>
+							<h2>O que rola nos nossos eventos</h2>
 							<p>
 								Participe das nossas noites de jogos e tenha uma experiência
 								memorável!
@@ -181,24 +173,9 @@ export default function Eventos() {
 							</div>
 
 							<div className={styles.gameNightInfo}>
-								<p>
-									Confira nossa <strong> página no Sympla</strong> e
-									<strong> acompanhe nosso Instagram</strong> para não perder os
-									próximos eventos!
-								</p>
+								<p>Acompanhe nosso Instagram para não perder nenhum evento!</p>
 
 								<div className={styles.gameNightActions}>
-									<button
-										onClick={() =>
-											window.open(
-												'https://www.sympla.com.br/produtor/espiritoludico',
-												'_blank',
-											)
-										}
-										className={styles.primaryButton}
-									>
-										Ver Próximos Eventos
-									</button>
 									<button
 										onClick={() =>
 											window.open(
@@ -267,9 +244,9 @@ export default function Eventos() {
 						</div>
 					</div>
 
-					<div className={styles.eventsSection}>
+					<div id='contratar' className={styles.eventsSection}>
 						<div className={styles.eventsHeader}>
-							<h3>Eventos Corporativos e Sociais</h3>
+							<h2>Quer um evento só seu?</h2>
 							<p>
 								Trabalhamos com eventos diversos: aniversários, confraternização
 								de empresas, eventos em escolas, comunidades, etc.

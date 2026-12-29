@@ -1,0 +1,201 @@
+.agenda {
+	padding: 8rem 2rem 3rem;
+	background: #fff;
+}
+
+.chamada {
+	padding: 4rem 2rem;
+	background: #fff;
+}
+
+.chamada .link {
+	display: inline-block;
+	padding: 0.75rem 0;
+	margin-top: 0.5rem;
+}
+
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+}
+
+.agenda h1 {
+	font-size: 3rem;
+	font-weight: 800;
+	margin-bottom: 0.75rem;
+}
+
+.intro {
+	font-size: 1.2rem;
+	line-height: 1.6;
+	color: #555;
+	max-width: 640px;
+}
+
+.agenda h2 {
+	font-size: 1.75rem;
+	margin: 2.5rem 0 1.25rem;
+	scroll-margin-top: 100px;
+}
+
+.proximos {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+	gap: 1.25rem;
+}
+
+.proximos .destaque {
+	grid-column: 1 / -1;
+}
+
+.depois {
+	display: contents;
+}
+
+.destaque {
+	display: flex;
+	min-height: 300px;
+	border-radius: 16px;
+	overflow: hidden;
+	background: #14295c;
+	color: #fff;
+}
+
+.destaqueArte {
+	position: relative;
+	flex: 0 0 320px;
+}
+
+.destaqueArte img {
+	object-fit: cover;
+}
+
+.destaqueTexto {
+	padding: 2rem;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	justify-content: center;
+	gap: 0.75rem;
+	font-size: 1.1rem;
+	line-height: 1.5;
+}
+
+.destaqueTexto h3 {
+	font-size: 2rem;
+	line-height: 1.15;
+}
+
+.etiqueta {
+	font-size: 1rem;
+	font-weight: 700;
+	color: #ffb79c;
+}
+
+.botaoBranco {
+	margin-top: 0.5rem;
+	padding: 0.75rem 1.5rem;
+	border-radius: 50px;
+	background: #fff;
+	color: #14295c;
+	font-weight: 700;
+	transition: transform 0.3s ease;
+}
+
+.botaoBranco:hover {
+	transform: translateY(-2px);
+}
+
+.cartaoFuturo {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+	padding: 1.5rem;
+	border-radius: 16px;
+	background: #1a0a00;
+	color: #fff;
+	line-height: 1.5;
+}
+
+.cartaoFuturo h3 {
+	font-size: 1.5rem;
+}
+
+.cartaoFuturo:hover h3,
+.cartaoAnterior:hover h3 {
+	text-decoration: underline;
+	text-underline-offset: 4px;
+}
+
+.anteriores {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(min(100%, 420px), 1fr));
+	gap: 1.25rem;
+}
+
+.cartaoAnterior {
+	display: flex;
+	border: 1px solid var(--border-light);
+	border-radius: 16px;
+	overflow: hidden;
+	line-height: 1.5;
+}
+
+.cartaoAnterior img {
+	width: 45%;
+	height: auto;
+	object-fit: cover;
+}
+
+.cartaoAnterior > div {
+	padding: 1.25rem;
+}
+
+.cartaoAnterior p {
+	color: #555;
+}
+
+.link {
+	color: var(--primary-blue);
+	font-weight: 700;
+	text-decoration: underline;
+	text-underline-offset: 3px;
+}
+
+.contratar {
+	margin-top: 2.5rem;
+	padding: 1.25rem 1.5rem;
+	border-radius: 16px;
+	background: #e8f2f8;
+	line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+	.agenda {
+		padding: 6rem 1rem 2rem;
+	}
+
+	.chamada {
+		padding: 2.5rem 1rem;
+	}
+
+	.agenda h1 {
+		font-size: 2.25rem;
+	}
+
+	.destaque {
+		flex-direction: column;
+	}
+
+	.destaqueArte {
+		flex-basis: 230px;
+	}
+
+	.destaqueTexto {
+		padding: 1.5rem;
+	}
+
+	.destaqueTexto h3 {
+		font-size: 1.6rem;
+	}
+}

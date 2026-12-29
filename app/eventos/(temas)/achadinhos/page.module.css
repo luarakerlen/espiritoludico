@@ -1,0 +1,12 @@
+.main {
+	min-height: 100vh;
+	background: #f8f9fa;
+	overflow-x: hidden;
+	padding-top: 126px;
+}
+
+@media (max-width: 768px) {
+	.main {
+		padding-top: 126px;
+	}
+}

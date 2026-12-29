@@ -1,5 +1,5 @@
 .eventos {
-	padding: 6rem 2rem;
+	padding: 3rem 2rem 6rem;
 	background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
 }
 
@@ -80,7 +80,7 @@
 	border-radius: 20px;
 }
 
-.gameNightContent h3 {
+.gameNightContent h2 {
 	font-size: 1.8rem;
 	font-weight: 700;
 	color: var(--foreground);
@@ -313,6 +313,7 @@
 }
 
 .eventsSection {
+	scroll-margin-top: 100px;
 	display: flex;
 	flex-direction: column;
 	gap: 2rem;
@@ -325,7 +326,7 @@
 	text-align: center;
 }
 
-.eventsHeader h3 {
+.eventsHeader h2 {
 	font-size: 1.8rem;
 	font-weight: 700;
 	color: var(--foreground);

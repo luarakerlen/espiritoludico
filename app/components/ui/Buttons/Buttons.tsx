@@ -1,6 +1,6 @@
-import { trackEvent } from '../../../game-nights/past/investigation/lib/analytics';
-import { AnalyticsCategory } from '../../../game-nights/past/investigation/lib/analytics/categories';
-import { AnalyticsEvent } from '../../../game-nights/past/investigation/lib/analytics/events';
+import { trackEvent } from '../../../eventos/(temas)/investigacao/lib/analytics';
+import { AnalyticsCategory } from '../../../eventos/(temas)/investigacao/lib/analytics/categories';
+import { AnalyticsEvent } from '../../../eventos/(temas)/investigacao/lib/analytics/events';
 import styles from './Buttons.module.css';
 
 const getButtonClasses = (variant?: string) => {
@@ -50,14 +50,14 @@ export const SymplaButton = ({
 
 interface WhatsappButtonProps extends ButtonProps {
 	ticketType?: string;
-	eventName?: string;
+	eventName: string;
 }
 
 export const WhatsappButton = ({ ticketType, eventName, label, variant = 'default' }: WhatsappButtonProps) => {
 	const handleWhatsAppClick = () => {
 		trackEvent(AnalyticsEvent.CLICK_WHATSAPP, AnalyticsCategory.COMPRA, label);
 		const message = encodeURIComponent(
-			`Olá! Gostaria de comprar ingressos ${ticketType ? `do tipo ${ticketType}` : ''} para o Espírito Lúdico Game Night - ${eventName} pelo Pix.`,
+			`Olá! Gostaria de comprar ingressos ${ticketType ? `do tipo ${ticketType} ` : ''}para o Espírito Lúdico Game Night - ${eventName} pelo Pix.`,
 		);
 		window.open(`https://wa.me/5527995240773?text=${message}`, '_blank');
 	};

@@ -2,6 +2,7 @@
 
 import { phoneNumber } from '../../helpers/consts';
 import Image from 'next/image';
+import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import styles from './Footer.module.css';
 
@@ -122,9 +123,7 @@ export default function Footer() {
 								</button>
 							</li>
 							<li>
-								<button onClick={() => scrollToSection('eventos')}>
-									Eventos
-								</button>
+								<Link href='/eventos'>Eventos</Link>
 							</li>
 						</ul>
 					</div>

@@ -105,6 +105,7 @@
   gap: 0.75rem;
 }
 
+.links li a,
 .links li button,
 .services li button {
   background: none;
@@ -117,8 +118,10 @@
   padding: 0.25rem 0;
   position: relative;
   width: 100%;
+  display: block;
 }
 
+.links li a:hover,
 .links li button:hover,
 .services li button:hover {
   color: var(--primary-rose);
