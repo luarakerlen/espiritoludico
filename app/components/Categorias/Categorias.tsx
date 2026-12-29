@@ -13,9 +13,9 @@ export default function Categorias() {
 				'Jogos leves, rápidos e descomplicados, perfeitos para um momento descontraído.',
 			image: '/categorias/categoria-1.png',
 			price: {
-				'3 dias': null,
-				'6 dias': 'R$ 10,00',
-				'10 dias': 'R$ 15,00',
+				'3 dias': 'R$ 13,00',
+				'6 dias': 'R$ 15,00',
+				'10 dias': 'R$ 20,00',
 			},
 			games: [
 				'Lemur',
@@ -34,9 +34,9 @@ export default function Categorias() {
 				'Jogos ágeis e envolventes, que despertam a atenção e o raciocínio.',
 			image: '/categorias/categoria-2.png',
 			price: {
-				'3 dias': 'R$ 15,00',
-				'6 dias': 'R$ 20,00',
-				'10 dias': 'R$ 25,00',
+				'3 dias': 'R$ 23,00',
+				'6 dias': 'R$ 25,00',
+				'10 dias': 'R$ 30,00',
 			},
 			games: [
 				'Trio',
@@ -56,9 +56,9 @@ export default function Categorias() {
 				'Jogos que equilibram diversão e desafio, aquecendo a mesa com estratégia e interação.',
 			image: '/categorias/categoria-3.png',
 			price: {
-				'3 dias': 'R$ 25,00',
-				'6 dias': 'R$ 30,00',
-				'10 dias': 'R$ 35,00',
+				'3 dias': 'R$ 33,00',
+				'6 dias': 'R$ 35,00',
+				'10 dias': 'R$ 40,00',
 			},
 			games: [
 				'Lhama',
@@ -77,9 +77,9 @@ export default function Categorias() {
 				'Jogos imersivos, com mais profundidade e tomada de decisões impactantes.',
 			image: '/categorias/categoria-4.png',
 			price: {
-				'3 dias': 'R$ 35,00',
-				'6 dias': 'R$ 40,00',
-				'10 dias': 'R$ 45,00',
+				'3 dias': 'R$ 43,00',
+				'6 dias': 'R$ 45,00',
+				'10 dias': 'R$ 50,00',
 			},
 			games: [
 				'Azul',
@@ -98,9 +98,9 @@ export default function Categorias() {
 				'Os grandes desafios, que exigem dedicação e elevam a experiência ao máximo.',
 			image: '/categorias/categoria-5.png',
 			price: {
-				'3 dias': 'R$ 45,00',
-				'6 dias': 'R$ 50,00',
-				'10 dias': 'R$ 55,00',
+				'3 dias': 'R$ 53,00',
+				'6 dias': 'R$ 55,00',
+				'10 dias': 'R$ 60,00',
 			},
 			games: [
 				'Klask',
