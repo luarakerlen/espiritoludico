@@ -1,5 +1,4 @@
 import type { Metadata } from 'next';
-import GoogleAnalytics from './components/GoogleAnalytics/GoogleAnalytics';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -44,10 +43,5 @@ export default function InvestigationLayout({
 }: Readonly<{
 	children: React.ReactNode;
 }>) {
-	return (
-		<>
-			<GoogleAnalytics />
-			{children}
-		</>
-	);
+	return children;
 }

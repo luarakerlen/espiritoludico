@@ -252,9 +252,6 @@ export default function Footer() {
 							<button onClick={() => window.open('/privacidade', '_blank')}>
 								Política de Privacidade
 							</button>
-							<button onClick={() => window.open('/termos', '_blank')}>
-								Termos de Uso
-							</button>
 						</div>
 					</div>
 				</div>

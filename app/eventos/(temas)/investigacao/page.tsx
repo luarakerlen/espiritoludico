@@ -1,4 +1,3 @@
-import AnalyticsTracker from './components/AnalyticsTracker/AnalyticsTracker';
 import Header from './components/Header/Header';
 import { buscarEvento, jaAconteceu } from '../../../helpers/gameNights';
 import Hero from './components/Hero/Hero';
@@ -15,7 +14,6 @@ export default function InvestigationPage() {
 	return (
 		<div className='investigationTheme'>
 			<main className={styles.main}>
-				<AnalyticsTracker />
 				<Header encerrado={encerrado} />
 				<Hero encerrado={encerrado} />
 				<EventInfo />
