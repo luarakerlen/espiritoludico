@@ -17,6 +17,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 1rem;
 }
 
 .logo {
@@ -38,7 +39,7 @@
 .nav {
   display: flex;
   align-items: center;
-  gap: 2rem;
+  gap: 1.5rem;
 }
 
 .navOpen {
@@ -70,6 +71,11 @@
   position: relative;
   transition: color 0.3s ease;
   padding: 0.5rem 0;
+}
+
+/* Mesmo tamanho de letra dos botões do menu */
+.navPageLink {
+  font-size: 13.3333px;
 }
 
 .navLink::after {
@@ -109,6 +115,7 @@
   transition: all 0.3s ease;
   text-decoration: none;
   font-size: 0.9rem;
+  white-space: nowrap;
 }
 
 .whatsappButton {

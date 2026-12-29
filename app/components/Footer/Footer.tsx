@@ -2,9 +2,12 @@
 
 import { phoneNumber } from '../../helpers/consts';
 import Image from 'next/image';
+import { usePathname } from 'next/navigation';
 import styles from './Footer.module.css';
 
 export default function Footer() {
+	const pathname = usePathname();
+
 	const openWhatsApp = (
 		message: string = 'Olá! Gostaria de saber mais sobre a Espírito Lúdico.',
 	) => {
@@ -20,6 +23,11 @@ export default function Footer() {
 	};
 
 	const scrollToSection = (sectionId: string) => {
+		if (pathname !== '/') {
+			window.location.href = `/#${sectionId}`;
+			return;
+		}
+
 		const element = document.getElementById(sectionId);
 		element?.scrollIntoView({ behavior: 'smooth' });
 	};

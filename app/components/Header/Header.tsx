@@ -2,14 +2,22 @@
 
 import { useState } from "react";
 import Image from 'next/image';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import styles from './Header.module.css';
 import EventosNav from './EventosNav';
 import { phoneNumber } from '../../helpers/consts';
 
 export default function Header() {
 	const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+	const pathname = usePathname();
 
 	const scrollToSection = (sectionId: string) => {
+		if (pathname !== '/') {
+			window.location.href = `/#${sectionId}`;
+			return;
+		}
+
 		const element = document.getElementById(sectionId);
 		element?.scrollIntoView({ behavior: 'smooth' });
 		setMobileMenuOpen(false);
@@ -73,6 +81,13 @@ export default function Header() {
 					>
 						Quem somos
 					</button>
+					<Link
+						href='/ranking'
+						className={`${styles.navLink} ${styles.navPageLink}`}
+						onClick={() => setMobileMenuOpen(false)}
+					>
+						Ranking
+					</Link>
 				</nav>
 
 				<div className={styles.actions}>
