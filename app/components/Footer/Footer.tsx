@@ -19,7 +19,7 @@ export default function Footer() {
 	};
 
 	const openRentSite = () => {
-		window.open('https://espiritoludico.lends.com.br/', '_blank');
+		window.open('https://espiritoludico.rejoy.com.br/', '_blank');
 	};
 
 	const scrollToSection = (sectionId: string) => {
@@ -83,7 +83,7 @@ export default function Footer() {
 							</button>
 							<button
 								onClick={() =>
-									window.open('https://espiritoludico.lends.com.br/', '_blank')
+									window.open('https://espiritoludico.rejoy.com.br/', '_blank')
 								}
 								className={styles.socialButton}
 								aria-label='Acervo'

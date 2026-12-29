@@ -141,7 +141,7 @@ export default function PorQueAlugar() {
 							<p>Fale conosco e descubra o plano perfeito para você!</p>
 							<button
 								onClick={() =>
-									window.open('https://espiritoludico.lends.com.br/', '_blank')
+									window.open('https://espiritoludico.rejoy.com.br/', '_blank')
 								}
 								className={styles.ctaButton}
 							>

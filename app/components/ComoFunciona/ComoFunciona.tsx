@@ -99,7 +99,7 @@ export default function ComoFunciona() {
 							</button>
 							<button
 								onClick={() =>
-									window.open('https://espiritoludico.lends.com.br/', '_blank')
+									window.open('https://espiritoludico.rejoy.com.br/', '_blank')
 								}
 								className={styles.secondaryButton}
 							>

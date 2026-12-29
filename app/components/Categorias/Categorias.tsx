@@ -124,7 +124,7 @@ export default function Categorias() {
 	};
 
 	const openRentSite = () => {
-		window.open('https://espiritoludico.lends.com.br/search', '_blank');
+		window.open('https://espiritoludico.rejoy.com.br/search', '_blank');
 	};
 
 	return (
