@@ -78,6 +78,12 @@ export default function Header() {
 					>
 						Jogos e preços
 					</button>
+					<button
+						onClick={() => scrollToSection('quem-somos')}
+						className={styles.navLink}
+					>
+						Quem somos
+					</button>
 					<Link
 						href='/eventos'
 						className={`${styles.navLink} ${styles.navPageLink} ${pathname === '/eventos' ? styles.navAtual : ''}`}
@@ -94,12 +100,6 @@ export default function Header() {
 					>
 						Ranking
 					</Link>
-					<button
-						onClick={() => scrollToSection('quem-somos')}
-						className={styles.navLink}
-					>
-						Quem somos
-					</button>
 					<div className={styles.menuActions}>{botoes}</div>
 				</nav>
 
