@@ -14,6 +14,20 @@ export const metadata: Metadata = {
 	title: 'Achadinhos da Espírito Lúdico - Espírito Lúdico',
 	description:
 		'Descubra jogos de tabuleiro incríveis que quase ninguém conhece! Ganhe estrelinhas e brindes em cada jogo experimentado.',
+	openGraph: {
+		title: 'Achadinhos da Espírito Lúdico, 30 de janeiro',
+		description:
+			'Descubra jogos de tabuleiro incríveis que quase ninguém conhece!',
+		images: [
+			{
+				url: '/paginas-eventos/achadinhos/arte-30-janeiro.jpg',
+				width: 1600,
+				height: 838,
+			},
+		],
+		locale: 'pt_BR',
+		type: 'website',
+	},
 };
 
 export default function AchadinhosPage() {

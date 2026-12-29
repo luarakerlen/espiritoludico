@@ -14,9 +14,9 @@ const Hero = ({ encerrado }: { encerrado: boolean }) => {
 				<div className={styles.leftColumn}>
 					<div className={styles.artContainer}>
 						<Image
-							src='/paginas-eventos/achadinhos/arte-titulo.jpg'
-							alt='Espírito Lúdico Game Night - Achadinhos'
-							width={832}
+							src='/paginas-eventos/achadinhos/arte-30-janeiro.jpg'
+							alt='Espírito Lúdico Game Night - Achadinhos, 30 de janeiro'
+							width={1600}
 							height={838}
 							className={styles.mainArt}
 							priority

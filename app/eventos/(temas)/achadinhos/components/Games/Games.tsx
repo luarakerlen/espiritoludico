@@ -33,11 +33,47 @@ const games: Game[] = [
 	},
 	{
 		name: 'Alieninjas',
-		description: 'Alieninjas traz 5 jogos únicos em uma única caixa, nos quais serão testados sua agilidade, memória e raciocínio, promovendo o vencedor ao cargo de comandante da instituição.',
-		players: '2-6 jogadores',
+		description: 'Alieninjas traz 5 jogos únicos em uma única caixa, nos quais serão testados sua agilidade, memória e raciocínio, promovendo o vencedor ao cargo de comandante da instituição. Com a expansão que vem na nossa caixa, dá para jogar em até 7 pessoas!',
+		players: '2-7 jogadores',
 		duration: '30 minutos',
 		image: '/jogos/alieninjas2.jpg',
 		ludopediaUrl: 'https://ludopedia.com.br/jogo/alieninjas',
+	},
+	{
+		name: 'ColorFox',
+		description:
+			'Conecte cartas pelas cores e ganhe palitos de fósforo coloridos. Quanto mais cores diferentes você juntar, mais pontos faz, mas fique de olho: os adversários podem trocar palitos com você! Rápido e fácil de aprender.',
+		players: '2-4 jogadores',
+		duration: '15 minutos',
+		image: '/jogos/colorfox.jpg',
+		ludopediaUrl: 'https://ludopedia.com.br/jogo/colorfox',
+	},
+	{
+		name: 'Dingo!',
+		description:
+			'Um bingo turbinado! Vire o dado pelo tabuleiro para riscar números e cores da sua cartela e feche 5 casas em linha ou da mesma cor. Quem completar três Dingos primeiro leva a melhor.',
+		players: '2-4 jogadores',
+		duration: '30 minutos',
+		image: '/jogos/dingo.jpg',
+		ludopediaUrl: 'https://ludopedia.com.br/jogo/drebo',
+	},
+	{
+		name: 'Quorum',
+		description:
+			'Você é um senador romano em busca de poder. A cada rodada, escolha e jogue uma carta para espalhar sua influência pelas províncias de Roma. No final, vence quem somar mais pontos. Para quem gosta de pensar um pouco mais.',
+		players: '2-4 jogadores',
+		duration: '45 minutos',
+		image: '/jogos/quorum.jpg',
+		ludopediaUrl: 'https://ludopedia.com.br/jogo/quorum',
+	},
+	{
+		name: 'Village Green',
+		description:
+			'É primavera e a sua vila quer ganhar o concurso de jardim mais bonito! Combine flores, árvores, estátuas e lagos nas suas cartas para cumprir os objetivos dos prêmios e deixar as vilas vizinhas verdes de inveja.',
+		players: '1-5 jogadores',
+		duration: '30 minutos',
+		image: '/jogos/village-green.jpg',
+		ludopediaUrl: 'https://ludopedia.com.br/jogo/village-green',
 	},
 ];
 
@@ -49,8 +85,7 @@ const Games = () => {
 					<h2 className={styles.title}>Achadinhos do Evento</h2>
 					<div className={styles.decorationLine}></div>
 					<p className={styles.subtitle}>
-						Conheça alguns dos jogos incríveis que você vai descobrir na nossa
-						Game Night
+						Conheça os jogos incríveis que você vai descobrir na nossa Game Night
 					</p>
 				</div>
 

@@ -37,9 +37,9 @@ export const gameNights: GameNightEvent[] = [
 		href: '/eventos/achadinhos',
 		quando: 'Sábado, 30 de janeiro de 2027, 18h30',
 		quandoCurto: 'em 30 de janeiro',
-		fim: '2027-01-30T22:00:00-03:00',
+		fim: '2027-01-30T21:30:00-03:00',
 		local: LOCAL_BERGZ,
-		// Recorte só com o título: a arte completa ainda traz a data antiga
+		// Recorte quadrado para os cartões; a arte completa fica na página do evento
 		arte: '/paginas-eventos/achadinhos/arte-titulo.jpg',
 	},
 	{

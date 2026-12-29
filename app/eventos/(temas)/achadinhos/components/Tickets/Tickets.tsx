@@ -92,7 +92,7 @@ const Tickets = ({ encerrado }: { encerrado: boolean }) => {
 
 	const eventInfo = {
 		date: '30 de janeiro de 2027',
-		time: '18h30 às 22h',
+		time: '18h30 às 21h30',
 		location: "Pizzaria e Galetos Berg'z",
 	};
 

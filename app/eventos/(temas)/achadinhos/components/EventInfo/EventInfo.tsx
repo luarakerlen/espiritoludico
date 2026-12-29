@@ -13,14 +13,14 @@ const EventInfo = () => {
 			number: '02',
 			title: 'Jogue e Ganhe Estrelinhas',
 			description:
-				'Para cada achadinho que você jogar, você ganha uma estrelinha! Quanto mais jogos experimentar, mais estrelinhas acumula. É uma recompensa pela sua curiosidade.',
+				'Jogue os achadinhos e ganhe estrelinhas! Quanto mais jogos experimentar, mais estrelinhas acumula. É uma recompensa pela sua curiosidade.',
 			icon: '⭐',
 		},
 		{
 			number: '03',
 			title: 'Troque por Brindes',
 			description:
-				'Cada estrelinha pode ser trocada por brindes! Quanto mais estrelinhas, mais brindes você consegue. Todo o acervo também estará disponível para jogar livremente.',
+				'Junte suas estrelinhas e troque por brindes! Todo o acervo também estará disponível para jogar livremente.',
 			icon: '🎁',
 		},
 	];

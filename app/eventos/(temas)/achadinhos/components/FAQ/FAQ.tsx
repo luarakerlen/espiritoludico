@@ -19,7 +19,7 @@ const FAQ = () => {
 		{
 			question: 'Como funciona o sistema de estrelinhas?',
 			answer:
-				'Para cada achadinho que você jogar, você ganha uma estrelinha! Cada estrelinha nova desbloqueia brindes. É nossa forma de recompensar sua curiosidade e incentivar a descoberta de novos jogos.',
+				'Jogando os achadinhos, você ganha estrelinhas e depois troca por brindes! É nossa forma de recompensar sua curiosidade e incentivar a descoberta de novos jogos.',
 		},
 		{
 			question: 'Preciso ter experiência com jogos de tabuleiro?',

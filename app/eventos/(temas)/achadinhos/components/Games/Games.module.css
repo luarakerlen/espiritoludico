@@ -40,12 +40,16 @@
 }
 
 .gamesGrid {
-	display: grid;
-	grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
 	gap: 2rem;
 }
 
 .gameCard {
+	display: flex;
+	flex-direction: column;
+	flex: 0 1 350px;
 	background: rgba(255, 255, 255, 0.9);
 	border: 2px solid rgba(255, 107, 53, 0.3);
 	border-radius: 16px;
@@ -80,6 +84,9 @@
 }
 
 .gameContent {
+	display: flex;
+	flex-direction: column;
+	flex: 1;
 	padding: 1.5rem;
 }
 
@@ -99,7 +106,9 @@
 
 .gameInfo {
 	display: flex;
-	gap: 1.5rem;
+	flex-wrap: wrap;
+	gap: 0.5rem 1.25rem;
+	margin-top: auto;
 	margin-bottom: 1.25rem;
 }
 
@@ -120,7 +129,7 @@
 }
 
 .ludopediaLink {
-	display: inline-block;
+	align-self: flex-start;
 	background: linear-gradient(135deg, #005f99, #08306f);
 	color: #fff;
 	padding: 0.75rem 1.5rem;
@@ -131,10 +140,13 @@
 	font-size: 0.9rem;
 }
 
-.ludopediaLink:hover {
-	background: linear-gradient(135deg, #08306f, #005f99);
+/* a.ludopediaLink vence a cor global de a:hover */
+a.ludopediaLink:hover,
+a.ludopediaLink:focus-visible {
+	background: #e6397d;
+	color: #fff;
 	transform: translateY(-2px);
-	box-shadow: 0 4px 15px rgba(0, 95, 153, 0.3);
+	box-shadow: 0 4px 15px rgba(230, 57, 125, 0.35);
 }
 
 @media (max-width: 768px) {
@@ -150,8 +162,8 @@
 		font-size: 1rem;
 	}
 
-	.gamesGrid {
-		grid-template-columns: 1fr;
+	.gameCard {
+		flex: 1 1 100%;
 	}
 
 	.gameImage {
