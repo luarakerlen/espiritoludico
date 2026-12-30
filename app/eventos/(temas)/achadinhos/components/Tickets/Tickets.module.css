@@ -126,6 +126,8 @@
 	padding: 2rem;
 	transition: all 0.3s ease;
 	height: 100%;
+	display: flex;
+	flex-direction: column;
 	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
 }
 
@@ -161,6 +163,12 @@
 	font-size: 2rem;
 	color: #1a1a1a;
 	font-weight: 700;
+}
+
+.comTaxa {
+	margin: 0.25rem 0 0;
+	color: #4a4a4a;
+	font-size: 0.875rem;
 }
 
 .ticketDescription {
@@ -209,7 +217,7 @@
 	display: flex;
 	flex-direction: column;
 	gap: 0.75rem;
-	margin-top: 1.5rem;
+	margin-top: auto;
 }
 
 @media (max-width: 768px) {

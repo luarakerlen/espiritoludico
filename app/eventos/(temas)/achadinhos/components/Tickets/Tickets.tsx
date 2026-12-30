@@ -1,22 +1,24 @@
 'use client';
 
-import { WhatsappButton } from '../../../../../components/ui';
+import { RejoyButton, WhatsappButton } from '../../../../../components/ui';
+import { buscarEvento } from '../../../../../helpers/gameNights';
 import styles from './Tickets.module.css';
 
 const Tickets = ({ encerrado }: { encerrado: boolean }) => {
 	const ticketTypes = [
 		{
-			type: 'Lote exclusivo',
+			type: 'Dupla',
+			dupla: true,
 			price: 'R$ 40,00',
 			description: <span>
-				Por dupla
+				Por dupla no 1º lote (R$ 50,00 no 2º lote)
 				<br/>
 				<span style={{ fontSize: '0.875rem' }}>Um ingresso para um veterano e um para um amigo que nunca esteve em nossos eventos.</span>
 			</span>,
-			salesUntil: 'Em breve',
+			salesUntil: 'de 4 a 30 de janeiro',
 			features: [
 				{
-					text: 'Exclusivo quem já esteve em nossos eventos anteriores e convidar um amigo que nunca foi',
+					text: 'Exclusivo para quem já veio a um evento nosso e vai trazer alguém que nunca veio',
 					hasAccess: true,
 				},
 				{
@@ -40,9 +42,10 @@ const Tickets = ({ encerrado }: { encerrado: boolean }) => {
 		},
 		{
 			type: '1º Lote',
+			dupla: false,
 			price: 'R$ 25,00',
 			description: 'Por pessoa',
-			salesUntil: 'Em breve',
+			salesUntil: 'de 4 a 16 de janeiro',
 			features: [
 				{
 					text: 'Acesso a todos os achadinhos selecionados',
@@ -65,9 +68,10 @@ const Tickets = ({ encerrado }: { encerrado: boolean }) => {
 		},
 		{
 			type: '2º Lote',
+			dupla: false,
 			price: 'R$ 30,00',
 			description: 'Por pessoa',
-			salesUntil: 'Em breve',
+			salesUntil: 'de 17 a 30 de janeiro',
 			features: [
 				{
 					text: 'Acesso a todos os achadinhos selecionados',
@@ -141,12 +145,15 @@ const Tickets = ({ encerrado }: { encerrado: boolean }) => {
 											<h3 className={styles.ticketType}>{ticket.type}</h3>
 											<div className={styles.price}>
 												<span className={styles.currency}>{ticket.price}</span>
+												<p className={styles.comTaxa}>
+													No Pix, sem taxa. Pela plataforma, há taxa.
+												</p>
 											</div>
 											<p className={styles.ticketDescription}>
 												{ticket.description}
 											</p>
 											<div className={styles.salesUntil}>
-												Vendas até: {ticket.salesUntil}
+												Vendas: {ticket.salesUntil}
 											</div>
 										</div>
 
@@ -162,10 +169,23 @@ const Tickets = ({ encerrado }: { encerrado: boolean }) => {
 										</ul>
 
 										<div className={styles.ticketButtons}>
-											<WhatsappButton
-												ticketType={ticket.type}
-												eventName='Achadinhos'
-											/>
+											{ticket.dupla ? (
+												<WhatsappButton
+													eventName='Achadinhos'
+													texto='Pedir o link no WhatsApp'
+													mensagem='Olá! Já fui a um evento da Espírito Lúdico e quero levar alguém que nunca foi. Pode me mandar o link do ingresso Dupla do Achadinhos?'
+												/>
+											) : (
+												<>
+													<RejoyButton
+														url={buscarEvento('achadinhos').ingressos!}
+													/>
+													<WhatsappButton
+														ticketType={ticket.type}
+														eventName='Achadinhos'
+													/>
+												</>
+											)}
 										</div>
 									</div>
 								</div>

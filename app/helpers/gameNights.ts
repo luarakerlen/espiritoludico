@@ -15,6 +15,8 @@ export type GameNightEvent = {
 	fim?: string;
 	local?: string;
 	arte?: string;
+	/** Página de venda dos ingressos */
+	ingressos?: string;
 };
 
 const LOCAL_BERGZ = "Pizzaria e Galetos Berg'z, Itapemirim, Cariacica";
@@ -41,6 +43,8 @@ export const gameNights: GameNightEvent[] = [
 		local: LOCAL_BERGZ,
 		// Recorte quadrado para os cartões; a arte completa fica na página do evento
 		arte: '/paginas-eventos/achadinhos/arte-titulo.jpg',
+		ingressos:
+			'https://espiritoludico.rejoy.com.br/events/achadinhos-da-espirito-ludico',
 	},
 	{
 		slug: 'halloween',

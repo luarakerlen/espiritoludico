@@ -1,6 +1,7 @@
 'use client';
 
-import { WhatsappButton } from '../../../../../components/ui';
+import { RejoyButton, WhatsappButton } from '../../../../../components/ui';
+import { buscarEvento } from '../../../../../helpers/gameNights';
 import Image from 'next/image';
 import AvisoEvento from '../../../../../components/AvisoEvento/AvisoEvento';
 import Countdown from '../Countdown/Countdown';
@@ -40,6 +41,7 @@ const Hero = ({ encerrado }: { encerrado: boolean }) => {
 					) : (
 						<>
 							<div className={styles.buttonsContainer}>
+								<RejoyButton url={buscarEvento('achadinhos').ingressos!} />
 								<WhatsappButton eventName='Achadinhos' />
 							</div>
 
