@@ -48,16 +48,19 @@ export const SymplaButton = ({
 	);
 };
 
+// Links de verdade, e não window.open: navegadores como o do Instagram bloqueiam janelas abertas por script
 export const RejoyButton = ({
 	url,
 	variant = 'default',
 }: Pick<ButtonProps, 'variant'> & { url: string }) => (
-	<button
-		onClick={() => window.open(url, '_blank', 'noopener')}
+	<a
+		href={url}
+		target='_blank'
+		rel='noopener noreferrer'
 		className={getButtonClasses(variant)}
 	>
 		Comprar pela plataforma
-	</button>
+	</a>
 );
 
 interface WhatsappButtonProps extends ButtonProps {
@@ -77,21 +80,26 @@ export const WhatsappButton = ({
 	texto = 'Comprar via PIX (sem taxa)',
 	mensagem,
 }: WhatsappButtonProps) => {
-	const handleWhatsAppClick = () => {
-		trackEvent(AnalyticsEvent.CLICK_WHATSAPP, AnalyticsCategory.COMPRA, label);
-		const message = encodeURIComponent(
-			mensagem ??
-				`Olá! Gostaria de comprar ingressos ${ticketType ? `do tipo ${ticketType} ` : ''}para o Espírito Lúdico Game Night - ${eventName} pelo Pix.`,
-		);
-		window.open(`https://wa.me/5527995240773?text=${message}`, '_blank');
-	};
+	const message = encodeURIComponent(
+		mensagem ??
+			`Olá! Gostaria de comprar ingressos ${ticketType ? `do tipo ${ticketType} ` : ''}para o Espírito Lúdico Game Night - ${eventName} pelo Pix.`,
+	);
 
 	return (
-		<button
-			onClick={handleWhatsAppClick}
+		<a
+			href={`https://wa.me/5527995240773?text=${message}`}
+			target='_blank'
+			rel='noopener noreferrer'
+			onClick={() =>
+				trackEvent(
+					AnalyticsEvent.CLICK_WHATSAPP,
+					AnalyticsCategory.COMPRA,
+					label,
+				)
+			}
 			className={`${styles.whatsappButton} ${getButtonClasses(variant)}`}
 		>
 			{texto}
-		</button>
+		</a>
 	);
 };
