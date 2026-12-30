@@ -163,16 +163,29 @@
 .mes {
 	display: flex;
 	align-items: center;
-	gap: 0.5rem;
+	gap: 0.75rem;
+	color: var(--primary-blue);
+	font-weight: 700;
 }
 
 .mes select {
-	padding: 0.65rem 0.75rem;
-	border: 1px solid #8aa9bc;
-	border-radius: 8px;
-	background: white;
-	color: var(--foreground);
+	min-width: 11rem;
+	min-height: 50px;
+	padding: 0.7rem 3.25rem 0.7rem 1.25rem;
+	border: 2px solid var(--primary-blue);
+	border-radius: 50px;
+	appearance: none;
+	-webkit-appearance: none;
+	background: white
+		url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9' fill='none' stroke='%23e6397d' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 1.5 7 7l5.5-5.5'/%3E%3C/svg%3E")
+		no-repeat right 1.25rem center;
+	color: var(--primary-blue);
 	font: inherit;
+	cursor: pointer;
+}
+
+.mes select:hover {
+	background-color: #f0f7fb;
 }
 
 .dica {

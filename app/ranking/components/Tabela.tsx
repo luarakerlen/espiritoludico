@@ -15,6 +15,9 @@ const nomeDoMes = (mes: string) => {
 
 const plural = (pontos: number) => (pontos < 2 ? 'ponto' : 'pontos');
 
+const comInicialMaiuscula = (texto: string) =>
+	texto.charAt(0).toUpperCase() + texto.slice(1);
+
 export default function Tabela({ dados }: { dados: DadosRanking }) {
 	const [visao, setVisao] = useState<'mes' | 'geral'>('mes');
 	const [mes, setMes] = useState(dados.mesAtual);
@@ -47,7 +50,7 @@ export default function Tabela({ dados }: { dados: DadosRanking }) {
 						<select value={mes} onChange={(e) => setMes(e.target.value)}>
 							{dados.meses.map((m) => (
 								<option key={m} value={m}>
-									{nomeDoMes(m)}
+									{comInicialMaiuscula(nomeDoMes(m))}
 								</option>
 							))}
 						</select>
