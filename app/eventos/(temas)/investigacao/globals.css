@@ -15,20 +15,20 @@
   color: #fff;
 }
 
-::-webkit-scrollbar {
+:root:has(.investigationTheme)::-webkit-scrollbar {
   width: 8px;
 }
 
-::-webkit-scrollbar-track {
+:root:has(.investigationTheme)::-webkit-scrollbar-track {
   background: #2a2a2a;
 }
 
-::-webkit-scrollbar-thumb {
+:root:has(.investigationTheme)::-webkit-scrollbar-thumb {
   background: #9F1615;
   border-radius: 4px;
 }
 
-::-webkit-scrollbar-thumb:hover {
+:root:has(.investigationTheme)::-webkit-scrollbar-thumb:hover {
   background: #7a1010;
 }
 

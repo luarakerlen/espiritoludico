@@ -15,20 +15,20 @@
   color: #fff;
 }
 
-::-webkit-scrollbar {
+:root:has(.halloweenTheme)::-webkit-scrollbar {
   width: 8px;
 }
 
-::-webkit-scrollbar-track {
+:root:has(.halloweenTheme)::-webkit-scrollbar-track {
   background: #2d1f0f;
 }
 
-::-webkit-scrollbar-thumb {
+:root:has(.halloweenTheme)::-webkit-scrollbar-thumb {
   background: #ff6600;
   border-radius: 4px;
 }
 
-::-webkit-scrollbar-thumb:hover {
+:root:has(.halloweenTheme)::-webkit-scrollbar-thumb:hover {
   background: #ff3300;
 }
 

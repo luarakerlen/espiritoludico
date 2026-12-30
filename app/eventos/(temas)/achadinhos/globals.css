@@ -15,28 +15,29 @@
   color: #fff;
 }
 
-::-webkit-scrollbar {
+:root:has(.achadinhosTheme)::-webkit-scrollbar {
   width: 8px;
 }
 
-::-webkit-scrollbar-track {
+:root:has(.achadinhosTheme)::-webkit-scrollbar-track {
   background: #e9ecef;
 }
 
-::-webkit-scrollbar-thumb {
+:root:has(.achadinhosTheme)::-webkit-scrollbar-thumb {
   background: #FF6B35;
   border-radius: 4px;
 }
 
-::-webkit-scrollbar-thumb:hover {
+:root:has(.achadinhosTheme)::-webkit-scrollbar-thumb:hover {
   background: #E55A2B;
 }
 
-a {
+/* Só nesta página: sem o :where, a cor dos links vazava para o resto do site */
+:where(.achadinhosTheme) a {
   color: #005f99;
   text-decoration: none;
 }
 
-a:hover {
+:where(.achadinhosTheme) a:hover {
   color: #08306f;
 }
