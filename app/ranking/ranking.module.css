@@ -70,6 +70,7 @@
 
 .botaoRosa:hover {
 	background: #c92566;
+	color: white;
 }
 
 .botaoBranco {
@@ -79,14 +80,17 @@
 
 .botaoBranco:hover {
 	background: #e3f0f8;
+	color: var(--primary-blue);
 }
 
 .botaoContorno {
 	border-color: white;
+	color: white;
 }
 
 .botaoContorno:hover {
 	background: rgba(255, 255, 255, 0.15);
+	color: white;
 }
 
 .pagina a:focus-visible,
