@@ -11,11 +11,11 @@ const Tickets = ({ encerrado }: { encerrado: boolean }) => {
 			dupla: true,
 			price: 'R$ 40,00',
 			description: <span>
-				Por dupla no 1º lote (R$ 50,00 no 2º lote)
+				Por dupla (R$ 20,00 para cada um)
 				<br/>
 				<span style={{ fontSize: '0.875rem' }}>Um ingresso para um veterano e um para um amigo que nunca esteve em nossos eventos.</span>
 			</span>,
-			salesUntil: 'de 4 a 30 de janeiro',
+			salesUntil: 'de 6 a 30 de janeiro',
 			features: [
 				{
 					text: 'Exclusivo para quem já veio a um evento nosso e vai trazer alguém que nunca veio',
@@ -45,7 +45,7 @@ const Tickets = ({ encerrado }: { encerrado: boolean }) => {
 			dupla: false,
 			price: 'R$ 25,00',
 			description: 'Por pessoa',
-			salesUntil: 'de 4 a 16 de janeiro',
+			salesUntil: 'de 9 a 16 de janeiro',
 			features: [
 				{
 					text: 'Acesso a todos os achadinhos selecionados',
