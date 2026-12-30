@@ -98,6 +98,8 @@ const Tickets = ({ encerrado }: { encerrado: boolean }) => {
 		date: '30 de janeiro de 2027',
 		time: '18h30 às 21h30',
 		location: "Pizzaria e Galetos Berg'z",
+		address: 'Av. Amazonas, 250 - Itapemirim, Cariacica - ES',
+		mapsUrl: 'https://maps.app.goo.gl/eaGMiVaRuVk47CzX8',
 	};
 
 	return (
@@ -121,6 +123,15 @@ const Tickets = ({ encerrado }: { encerrado: boolean }) => {
 						<div className={styles.icon}>📍</div>
 						<h3>Onde?</h3>
 						<p>{eventInfo.location}</p>
+						<p>{eventInfo.address}</p>
+						<a
+							href={eventInfo.mapsUrl}
+							target='_blank'
+							rel='noopener noreferrer'
+							className={styles.mapsLink}
+						>
+							Ver no Google Maps
+						</a>
 					</div>
 				</div>
 
