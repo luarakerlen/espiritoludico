@@ -85,7 +85,8 @@ const Games = () => {
 					<h2 className={styles.title}>Achadinhos do Evento</h2>
 					<div className={styles.decorationLine}></div>
 					<p className={styles.subtitle}>
-						Conheça os jogos incríveis que você vai descobrir na nossa Game Night
+						Estes jogos rendem estrelinhas. E você também pode jogar todo o
+						nosso acervo!
 					</p>
 				</div>
 
